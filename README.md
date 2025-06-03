@@ -1,7 +1,6 @@
 # Doctor_recommendation_system
 ![architecture](asset/architecture.png)
 ### Technical Features
-
 1. **Langchain-Based Modular Architecture**
    Utilizes Langchain to build structured and composable chains (retrieval, prompt templates, document chains).
 
